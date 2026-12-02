@@ -73,7 +73,6 @@ class AsyncRequester
             
             // Remove and close the handle
             curl_multi_remove_handle($curlMultiHandle, $curlHandles[$i]);
-            curl_close($curlHandles[$i]);
         }
         
         // Clean up the curl_multi handle

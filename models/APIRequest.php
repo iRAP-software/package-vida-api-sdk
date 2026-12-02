@@ -63,8 +63,7 @@ class APIRequest
         $curlHandle = $this->getCurlHandleForSending();
         $response = curl_exec($curlHandle);
         $this->processResponse($response, $curlHandle);
-        curl_close($curlHandle);
-        
+
         if (defined('\iRAP\VidaSDK\IRAP_DIAGNOSTICS'))
         {
             echo 'Target: ' . $this->m_urlWithoutFilter . PHP_EOL;
